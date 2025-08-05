@@ -1,0 +1,11 @@
+Model,Release Date,Brier score
+GPT-4o-20240806,2024-08-06,0.1883
+GPT-4o-mini-20240718,2024-07-18
+GPT-4.1,2025-04-14,0.1542
+o3,2025-04-16,0.1352
+o3-pro,2025-06-10,0.1386
+Claude 3.5 Sonnet,2024-06-21,0.1947
+Claude 3.6 Sonnet,2024-10-22,0.1810
+Superforecasters,,0.0225
+crowd (Halawi),,0.149
+crowd (Karger),,0.122

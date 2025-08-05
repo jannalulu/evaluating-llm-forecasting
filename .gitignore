@@ -1,0 +1,5 @@
+
+.env
+*.pyc
+/metaculus_forecasters
+/data
